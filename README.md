@@ -36,7 +36,7 @@ If you haven't used Claude Code before:
    ```
 4. Clone this repo into that folder:
    ```
-   git clone [repo URL] .
+   git clone https://github.com/doademirr/ai-fluency-course.git .
    ```
 5. Start a Claude Code session in that folder:
    ```
